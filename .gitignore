@@ -1,0 +1,27 @@
+# Local data and packaging output
+/qa/
+/release/
+/private/
+/work/
+/dist/
+*.zip
+*.csv
+*.log
+recipro-backup*.json
+**/data/account.js
+**/data/follower*.js
+**/data/following*.js
+
+# Machine-specific files
+.DS_Store
+Thumbs.db
+.env*
+.local/
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+.impeccable/
+.agents/
+.codex/
+.vscode/

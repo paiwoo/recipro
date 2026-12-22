@@ -1,0 +1,17 @@
+name: 功能建议
+description: 说说核对名单的哪一步可以改进。
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 想解决什么问题
+      description: 请用虚构账号说明当前做法和不便之处，不要附真实数据。
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 期待的操作和结果
+      description: 请说明希望在哪种模式下使用，还需要哪些隐私或误操作保护。
+    validations:
+      required: true

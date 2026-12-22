@@ -1,0 +1,39 @@
+name: 使用问题或名单误判
+description: 反馈导入、扫描、关系分类或安装问题。请用虚构数据说明。
+body:
+  - type: markdown
+    attributes:
+      value: 请不要上传 X 归档、备份、CSV、浏览器日志、真实账号或关注名单。涉及隐私和安全的问题请查看 [安全报告说明](https://github.com/paiwoo/recipro/blob/main/SECURITY.md)。
+  - type: dropdown
+    id: area
+    attributes:
+      label: 在哪里遇到问题
+      options:
+        - 离线归档工具
+        - 扩展安装或更新
+        - 账号识别与扫描
+        - 关系判定或保护名单
+        - 备份、恢复或导出
+        - 其他
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 版本和环境
+      description: 请写明版本、浏览器及系统。相关时补充 X 的界面语言。
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 做了哪些操作，发生了什么
+      description: 请说明能否用交互预览或仓库自带的模拟归档重现。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期看到什么
+    validations:
+      required: true

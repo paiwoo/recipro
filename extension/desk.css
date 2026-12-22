@@ -1,0 +1,42 @@
+html {
+  background: #f2f5f7;
+  color: #536471;
+  font:
+    13px/1.55 -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    'Microsoft YaHei UI',
+    sans-serif;
+  cursor: default;
+}
+body {
+  margin: 0;
+}
+main {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+.flag {
+  margin-top: max(6px, calc(50dvh - 364px));
+  letter-spacing: 0.2px;
+  text-align: center;
+}
+html.night {
+  color-scheme: dark;
+  background: #0a0f14;
+  color: #a2b2bf;
+}
+@media (max-height: 720px) {
+  .flag {
+    display: none;
+  }
+}
+@media (prefers-color-scheme: dark) {
+  html:not(.light) {
+    background: #0a0f14;
+    color: #a2b2bf;
+  }
+}

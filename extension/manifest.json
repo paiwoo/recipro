@@ -1,0 +1,60 @@
+{
+  "manifest_version": 3,
+  "name": "互关清单 · Recipro",
+  "version": "0.1.0",
+  "description": "在 X 上核对互关、未回关和关系变化。支持本地归档、保护名单及逐人核对，不会自动关注或取关。",
+  "minimum_chrome_version": "120",
+  "permissions": [
+    "storage"
+  ],
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "action": {
+    "default_title": "互关清单 · 展开或收起",
+    "default_icon": {
+      "16": "icons/16.png",
+      "32": "icons/32.png",
+      "48": "icons/48.png",
+      "128": "icons/128.png"
+    }
+  },
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://x.com/*"
+      ],
+      "js": [
+        "model.js",
+        "archive.js",
+        "page.js",
+        "store.js",
+        "view.js",
+        "dialogs.js",
+        "scan.js",
+        "panel.js",
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "panel.css"
+      ],
+      "matches": [
+        "https://x.com/*"
+      ]
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'; connect-src 'none'; base-uri 'none'; frame-ancestors 'none'"
+  }
+}
